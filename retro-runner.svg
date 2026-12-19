@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140">
+<rect width="800" height="140" fill="#0d1117"/>
+<rect y="112" width="800" height="28" fill="#1f6feb"/>
+<g fill="#3fb950"><rect x="40" y="96" width="16" height="16"/><rect x="200" y="96" width="16" height="16"/><rect x="420" y="96" width="16" height="16"/><rect x="640" y="96" width="16" height="16"/></g>
+<g><animateTransform attributeName="transform" type="translate" from="-60 0" to="820 0" dur="7s" repeatCount="indefinite"/>
+<rect x="0" y="62" width="28" height="10" fill="#e5534b"/><rect x="4" y="72" width="20" height="18" fill="#f2cc60"/><rect x="2" y="90" width="24" height="18" fill="#1f6feb"/><rect x="2" y="108" width="10" height="10" fill="#e5534b"/><rect x="18" y="108" width="10" height="10" fill="#e5534b"/></g>
+<g fill="#f2cc60"><circle cx="150" cy="60" r="8"><animate attributeName="cy" values="60;48;60" dur="1s" repeatCount="indefinite"/></circle><circle cx="360" cy="60" r="8"><animate attributeName="cy" values="60;48;60" dur="1.2s" repeatCount="indefinite"/></circle><circle cx="580" cy="60" r="8"><animate attributeName="cy" values="60;48;60" dur="0.9s" repeatCount="indefinite"/></circle></g>
+<text x="400" y="32" fill="#e6edf3" font-family="monospace" font-size="18" text-anchor="middle">LEVEL UP: SHIP · LEARN · REPEAT</text>
+</svg>
