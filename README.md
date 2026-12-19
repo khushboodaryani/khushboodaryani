@@ -32,14 +32,15 @@ Also: Socket.IO · WebRTC · BullMQ · Redux Toolkit · MySQL · Git/GitHub
 ### Things I've shipped
 
 - **OpenTreatment** — healthcare app with doctor booking, video consultation (WebRTC), real-time updates (Socket.IO) and Razorpay payments. Live on [Google Play](https://play.google.com/store/apps/details?id=com.opentreatment.app)
-- **Morning Ops Dashboard** — full-stack dashboard over 30 days of imperfect service data, with data-quality checks and tests. [Repo](https://github.com/khushboodaryani/id8nxt-morning-ops-dashboard) · [Live](https://id8nxt-morning-ops-dashboard.onrender.com)
-- **Slot Hold Booking Proof** — court slot booking with a 5-minute hold, countdown and idempotent payment handling. [Repo](https://github.com/khushboodaryani/slot-hold-booking-proof) · [Live](https://slot-hold-booking-proof.onrender.com)
+- **Ticket CRM / Helpdesk** — support ticketing system with SLA tracking, role-based access and real-time updates, built for customer business solutions at **Cognix**, a digital agency helping businesses with software and automation.
 
 ### Before OpenTreatment
 
 Full Stack Developer at **WayOne**, building MERN stack projects for clients — multi-tenant systems, CRM and business automation.
 
 <div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=khushboodaryani&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=khushboodaryani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 
