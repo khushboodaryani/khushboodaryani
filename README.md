@@ -43,3 +43,5 @@ Also: Socket.IO · WebRTC · BullMQ · Redux Toolkit · MySQL · Git/GitHub
 **[LinkedIn](https://www.linkedin.com/in/khushboo-daryani/) · khushboodaryani1@gmail.com**
 
 </div>
+
+![Contribution snake](https://raw.githubusercontent.com/khushboodaryani/khushboodaryani/output/github-snake.svg)
