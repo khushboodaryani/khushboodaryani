@@ -4,6 +4,10 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+React+Native;I+ship+products+to+production" alt="Typing SVG" />
 
+![Retro-runner](retro-runner.svg)
+
+
+
 **New Delhi, India · Building OpenTreatment**
 
 </div>
@@ -37,10 +41,8 @@ Also: Socket.IO · WebRTC · BullMQ · Redux Toolkit · MySQL · Git/GitHub
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=khushboodaryani&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=khushboodaryani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 
-**[LinkedIn](https://www.linkedin.com/in/khushboo-daryani/) · khushboodaryani1@gmail.com**
+**[LinkedIn](https://www.linkedin.com/in/khushboo-daryani/)**
 
 </div>
