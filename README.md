@@ -32,7 +32,7 @@ Also: Socket.IO · WebRTC · BullMQ · Redux Toolkit · MySQL · Git/GitHub
 ### Things I've shipped
 
 - **OpenTreatment** — healthcare app with doctor booking, video consultation (WebRTC), real-time updates (Socket.IO) and Razorpay payments. Live on [Google Play](https://play.google.com/store/apps/details?id=com.opentreatment.app)
-- **Ticket CRM / Helpdesk** — support ticketing system with SLA tracking, role-based access and real-time updates, built for customer business solutions at **Cognix**, a digital agency helping businesses with software and automation.
+- **Ticket CRM / Helpdesk** — support ticketing system with SLA tracking, role-based access and real-time updates, built for customer business solutions at **[Cognix](https://www.cognixs.in)**, a digital agency helping businesses with software and automation.
 
 ### Before OpenTreatment
 
